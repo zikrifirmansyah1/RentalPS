@@ -1,0 +1,131 @@
+Timestamp,Jenis_Aktivitas,Username,Deskripsi
+2025-11-16 08:17:12,LOGIN,admin,User berhasil login
+2025-11-16 08:17:12,DASHBOARD,admin,Mengakses dashboard
+2025-11-16 08:17:36,LOGOUT,admin,Logout dari sistem
+2025-11-16 08:17:38,LOGIN,admin,User berhasil login
+2025-11-16 08:17:38,DASHBOARD,admin,Mengakses dashboard
+2025-11-16 08:18:10,BUKA_RENTAL,admin,Membuka form rental
+2025-11-16 08:18:10,BUKA_RENTAL,admin,Membuka menu rental
+2025-11-16 08:18:45,MULAI_RENTAL,admin,Memulai rental PS5 Digital Edition untuk zz
+2025-11-16 08:19:28,SELESAI_RENTAL,admin,Menyelesaikan rental ID 1
+2025-11-16 09:37:44,LOGIN,admin,User berhasil login
+2025-11-16 09:37:44,DASHBOARD,admin,Mengakses dashboard
+2025-11-16 09:43:13,LOGIN,admin,User berhasil login
+2025-11-16 09:43:14,DASHBOARD,admin,Mengakses dashboard
+2025-11-16 09:45:13,LOGIN,admin,User berhasil login
+2025-11-16 09:45:13,DASHBOARD,admin,Mengakses dashboard
+2025-11-16 09:48:41,LOGIN,admin,User berhasil login
+2025-11-16 09:48:41,DASHBOARD,admin,Mengakses dashboard
+2025-11-16 09:48:43,BUKA_RENTAL,admin,Membuka form rental
+2025-11-16 09:48:43,BUKA_RENTAL,admin,Membuka menu rental
+2025-11-16 09:48:47,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form rental
+2025-11-16 09:48:48,BUKA_UNIT,admin,Membuka form unit
+2025-11-16 09:48:48,BUKA_UNIT,admin,Membuka menu unit
+2025-11-16 09:48:55,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form unit
+2025-11-16 09:48:57,BUKA_STOK,admin,Membuka form stok
+2025-11-16 09:48:57,BUKA_STOK,admin,Membuka menu stok
+2025-11-16 09:49:02,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form stok
+2025-11-16 09:51:35,LOGIN,admin,User berhasil login
+2025-11-16 09:51:35,DASHBOARD,admin,Mengakses dashboard
+2025-11-16 09:51:37,BUKA_LAPORAN,admin,Membuka form laporan
+2025-11-16 09:51:37,BUKA_LAPORAN,admin,Membuka menu laporan
+2025-11-16 09:51:54,REFRESH_LAPORAN,admin,Refresh laporan harian
+2025-11-16 09:52:09,PRINT_LAPORAN,admin,Print ringkasan laporan
+2025-11-16 09:52:17,PRINT_LAPORAN,admin,Print ringkasan laporan
+2025-11-16 09:52:18,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form laporan
+2025-11-16 09:52:19,LOGOUT,admin,Logout dari sistem
+2025-11-16 09:52:46,LOGIN,admin,User berhasil login
+2025-11-16 09:52:46,DASHBOARD,admin,Mengakses dashboard
+2025-11-16 09:52:51,BUKA_RENTAL,admin,Membuka form rental
+2025-11-16 09:52:51,BUKA_RENTAL,admin,Membuka menu rental
+2025-11-16 09:52:56,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form rental
+2025-11-16 09:52:57,BUKA_UNIT,admin,Membuka form unit
+2025-11-16 09:52:57,BUKA_UNIT,admin,Membuka menu unit
+2025-11-16 09:53:24,EDIT_UNIT,admin,Mengedit unit ID 1
+2025-11-16 09:53:32,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form unit
+2025-11-16 09:59:13,LOGOUT,admin,Logout dari sistem
+2025-11-18 13:52:18,LOGIN,admin,User berhasil login
+2025-11-18 13:52:18,DASHBOARD,admin,Mengakses dashboard
+2025-11-18 13:52:24,BUKA_UNIT,admin,Membuka form unit
+2025-11-18 13:52:24,BUKA_UNIT,admin,Membuka menu unit
+2025-11-18 13:52:32,EDIT_UNIT,admin,Mengedit unit ID 5
+2025-11-18 13:52:34,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form unit
+2025-11-18 13:52:37,BUKA_UNIT,admin,Membuka form unit
+2025-11-18 13:52:37,BUKA_UNIT,admin,Membuka menu unit
+2025-11-18 13:52:43,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form unit
+2025-11-18 13:52:51,BUKA_UNIT,admin,Membuka form unit
+2025-11-18 13:52:51,BUKA_UNIT,admin,Membuka menu unit
+2025-11-18 13:53:02,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form unit
+2025-11-18 13:53:05,BUKA_UNIT,admin,Membuka form unit
+2025-11-18 13:53:05,BUKA_UNIT,admin,Membuka menu unit
+2025-11-18 13:53:08,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form unit
+2025-11-18 13:53:10,BUKA_RENTAL,admin,Membuka form rental
+2025-11-18 13:53:10,BUKA_RENTAL,admin,Membuka menu rental
+2025-11-18 13:53:35,MULAI_RENTAL,admin,Memulai rental PS5 Disc Edition untuk zzzzzz
+2025-11-18 13:53:55,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form rental
+2025-11-18 13:53:59,BUKA_UNIT,admin,Membuka form unit
+2025-11-18 13:53:59,BUKA_UNIT,admin,Membuka menu unit
+2025-11-18 13:54:10,REFRESH_UNIT,admin,Refresh data unit
+2025-11-18 13:54:12,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form unit
+2025-11-18 13:54:14,BUKA_LAPORAN,admin,Membuka form laporan
+2025-11-18 13:54:14,BUKA_LAPORAN,admin,Membuka menu laporan
+2025-11-18 13:54:25,PRINT_LAPORAN,admin,Print ringkasan laporan
+2025-11-18 13:54:26,REFRESH_LAPORAN,admin,Refresh laporan harian
+2025-11-18 13:54:31,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form laporan
+2025-11-18 13:54:36,BUKA_STOK,admin,Membuka form stok
+2025-11-18 13:54:36,BUKA_STOK,admin,Membuka menu stok
+2025-11-18 13:54:45,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form stok
+2025-11-18 13:54:45,BUKA_UNIT,admin,Membuka form unit
+2025-11-18 13:54:45,BUKA_UNIT,admin,Membuka menu unit
+2025-11-18 13:54:47,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form unit
+2025-11-18 13:54:48,BUKA_RENTAL,admin,Membuka form rental
+2025-11-18 13:54:48,BUKA_RENTAL,admin,Membuka menu rental
+2025-11-18 13:55:02,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form rental
+2025-11-18 13:55:04,BUKA_UNIT,admin,Membuka form unit
+2025-11-18 13:55:04,BUKA_UNIT,admin,Membuka menu unit
+2025-11-18 13:55:05,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form unit
+2025-11-18 13:55:07,BUKA_STOK,admin,Membuka form stok
+2025-11-18 13:55:07,BUKA_STOK,admin,Membuka menu stok
+2025-11-18 13:55:10,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form stok
+2025-11-18 13:55:21,BUKA_UNIT,admin,Membuka form unit
+2025-11-18 13:55:21,BUKA_UNIT,admin,Membuka menu unit
+2025-11-18 13:55:22,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form unit
+2025-11-18 13:55:23,BUKA_RENTAL,admin,Membuka form rental
+2025-11-18 13:55:23,BUKA_RENTAL,admin,Membuka menu rental
+2025-11-18 13:55:47,SELESAI_RENTAL,admin,Menyelesaikan rental ID 1
+2025-11-18 13:55:52,SELESAI_RENTAL,admin,Menyelesaikan rental ID 2
+2025-11-18 13:55:56,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form rental
+2025-11-18 13:55:59,BUKA_UNIT,admin,Membuka form unit
+2025-11-18 13:55:59,BUKA_UNIT,admin,Membuka menu unit
+2025-11-18 13:56:02,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form unit
+2025-11-18 13:56:28,LOGIN,admin,User berhasil login
+2025-11-18 13:56:28,DASHBOARD,admin,Mengakses dashboard
+2025-11-18 13:56:35,BUKA_STOK,admin,Membuka form stok
+2025-11-18 13:56:35,BUKA_STOK,admin,Membuka menu stok
+2025-11-18 13:56:37,REFRESH_STOK,admin,Refresh data stok
+2025-11-18 13:56:39,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form stok
+2025-11-18 13:56:53,BUKA_UNIT,admin,Membuka form unit
+2025-11-18 13:56:53,BUKA_UNIT,admin,Membuka menu unit
+2025-11-18 13:56:56,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form unit
+2025-11-18 13:56:57,BUKA_RENTAL,admin,Membuka form rental
+2025-11-18 13:56:57,BUKA_RENTAL,admin,Membuka menu rental
+2025-11-18 13:56:58,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form rental
+2025-11-18 14:05:05,LOGIN,admin,User berhasil login
+2025-11-18 14:05:05,DASHBOARD,admin,Mengakses dashboard
+2025-11-18 14:05:10,BUKA_RENTAL,admin,Membuka form rental
+2025-11-18 14:05:10,BUKA_RENTAL,admin,Membuka menu rental
+2025-11-18 14:05:25,MULAI_RENTAL,admin,Memulai rental PS5 Digital Edition untuk zik
+2025-11-18 14:05:32,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form rental
+2025-11-18 14:20:02,LOGIN,admin,User berhasil login
+2025-11-18 14:20:02,DASHBOARD,admin,Mengakses dashboard
+2025-11-18 14:20:07,BUKA_UNIT,admin,Membuka form unit
+2025-11-18 14:20:07,BUKA_UNIT,admin,Membuka menu unit
+2025-11-18 14:20:09,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form unit
+2025-11-18 14:20:10,BUKA_RENTAL,admin,Membuka form rental
+2025-11-18 14:20:10,BUKA_RENTAL,admin,Membuka menu rental
+2025-11-18 14:20:15,SELESAI_RENTAL,admin,Menyelesaikan rental ID 4
+2025-11-18 14:20:18,KEMBALI_DASHBOARD,admin,Kembali ke dashboard dari form rental
+2025-11-18 14:20:19,REFRESH_DASHBOARD,admin,Refresh data dashboard
+2025-11-18 14:20:26,BUKA_LAPORAN,admin,Membuka form laporan
+2025-11-18 14:20:26,BUKA_LAPORAN,admin,Membuka menu laporan
+2025-11-18 14:20:30,PRINT_LAPORAN,admin,Print ringkasan laporan

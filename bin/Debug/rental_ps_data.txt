@@ -1,0 +1,6 @@
+﻿id,nama_unit,tipe,harga_per_jam,status,stok
+1,PS5 Digital Edition,PS5,15000,Tersedia,5
+2,PS5 Disc Edition,PS5,17000,Tersedia,2
+3,PS4 Pro 1TB,PS4,10000,Tersedia,4
+4,PS4 Slim 500GB,PS4,8000,Tersedia,3
+5,PS3 Super Slim,PS3,5000,Tersedia,1

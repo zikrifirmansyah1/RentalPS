@@ -1,0 +1,439 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zie\\source\\repos\\RentalPS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|c:\\users\\zie\\source\\repos\\rentalps\\frmdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmlaporan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmlaporan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmdashboard.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmdashboard.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmrental.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmrental.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmrental.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmrental.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmunit.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmunit.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmunit.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmunit.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmstok.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmstok.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmstok.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmstok.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmrental.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmrental.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmlupatpassword.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmlupatpassword.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmlaporan.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmlaporan.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmlaporan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmlaporan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\my project\\application.myapp||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:my project\\application.myapp||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\logger.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:logger.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\databasehelper.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:databasehelper.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\program.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:program.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmstok.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmstok.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmunit.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmunit.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmlupatpassword.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmlupatpassword.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmlupatpassword.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmlupatpassword.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmlogin.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmlogin.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|C:\\Users\\zie\\source\\repos\\RentalPS\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{933C8279-A952-4030-8592-EACA5709BCB4}|RentalPS.vbproj|solutionrelative:frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmLaporan.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLaporan.vb",
+              "RelativeDocumentMoniker": "frmLaporan.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLaporan.vb",
+              "RelativeToolTip": "frmLaporan.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:21:54.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmStok.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmStok.Designer.vb",
+              "RelativeDocumentMoniker": "frmStok.Designer.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmStok.Designer.vb",
+              "RelativeToolTip": "frmStok.Designer.vb",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAgwOUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-16T00:19:25.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmUnit.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmUnit.vb",
+              "RelativeDocumentMoniker": "frmUnit.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmUnit.vb",
+              "RelativeToolTip": "frmUnit.vb",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAgwMgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:20:11.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmUnit.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmUnit.Designer.vb",
+              "RelativeDocumentMoniker": "frmUnit.Designer.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmUnit.Designer.vb",
+              "RelativeToolTip": "frmUnit.Designer.vb",
+              "ViewState": "AgIAACoBAAAAAAAAAAAgwEkBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:30:54.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmDashboard.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmDashboard.vb",
+              "RelativeDocumentMoniker": "frmDashboard.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmDashboard.vb",
+              "RelativeToolTip": "frmDashboard.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:18:29.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmRental.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmRental.vb",
+              "RelativeDocumentMoniker": "frmRental.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmRental.vb [Design]",
+              "RelativeToolTip": "frmRental.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-16T00:59:49.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmLupatPassword.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLupatPassword.vb",
+              "RelativeDocumentMoniker": "frmLupatPassword.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLupatPassword.vb",
+              "RelativeToolTip": "frmLupatPassword.vb",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:26:11.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmDashboard.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmDashboard.vb",
+              "RelativeDocumentMoniker": "frmDashboard.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmDashboard.vb [Design]",
+              "RelativeToolTip": "frmDashboard.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:18:23.687Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmDashboard.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmDashboard.Designer.vb",
+              "RelativeDocumentMoniker": "frmDashboard.Designer.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmDashboard.Designer.vb",
+              "RelativeToolTip": "frmDashboard.Designer.vb",
+              "ViewState": "AgIAAIABAAAAAAAAAAAYwKEBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:27:13.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmStok.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmStok.vb",
+              "RelativeDocumentMoniker": "frmStok.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmStok.vb",
+              "RelativeToolTip": "frmStok.vb",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAgwIMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-16T00:17:17.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmRental.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmRental.Designer.vb",
+              "RelativeDocumentMoniker": "frmRental.Designer.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmRental.Designer.vb",
+              "RelativeToolTip": "frmRental.Designer.vb",
+              "ViewState": "AgIAAC0BAAAAAAAAAAAgwEwBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-16T01:01:53.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmRental.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmRental.vb",
+              "RelativeDocumentMoniker": "frmRental.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmRental.vb",
+              "RelativeToolTip": "frmRental.vb",
+              "ViewState": "AgIAABQBAAAAAAAAAAAgwDMBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-16T01:00:21.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmLaporan.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLaporan.Designer.vb",
+              "RelativeDocumentMoniker": "frmLaporan.Designer.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLaporan.Designer.vb",
+              "RelativeToolTip": "frmLaporan.Designer.vb",
+              "ViewState": "AgIAAAABAAAAAAAAAAAgwCsBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-16T00:21:30.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmLaporan.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLaporan.vb",
+              "RelativeDocumentMoniker": "frmLaporan.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLaporan.vb [Design]",
+              "RelativeToolTip": "frmLaporan.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:21:52.59Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DatabaseHelper.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\DatabaseHelper.vb",
+              "RelativeDocumentMoniker": "DatabaseHelper.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\DatabaseHelper.vb",
+              "RelativeToolTip": "DatabaseHelper.vb",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwGoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:04:23.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Application.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\My Project\\Application.Designer.vb",
+              "RelativeDocumentMoniker": "My Project\\Application.Designer.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\My Project\\Application.Designer.vb",
+              "RelativeToolTip": "My Project\\Application.Designer.vb",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwCIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-16T01:13:27.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Application.myapp",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\My Project\\Application.myapp",
+              "RelativeDocumentMoniker": "My Project\\Application.myapp",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\My Project\\Application.myapp",
+              "RelativeToolTip": "My Project\\Application.myapp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-16T01:12:53.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\Program.vb",
+              "RelativeDocumentMoniker": "Program.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\Program.vb",
+              "RelativeToolTip": "Program.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:23:11.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Logger.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\Logger.vb",
+              "RelativeDocumentMoniker": "Logger.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\Logger.vb",
+              "RelativeToolTip": "Logger.vb",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:05:16.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmLogin.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLogin.vb",
+              "RelativeDocumentMoniker": "frmLogin.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLogin.vb",
+              "RelativeToolTip": "frmLogin.vb",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:16:35.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmStok.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmStok.vb",
+              "RelativeDocumentMoniker": "frmStok.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmStok.vb [Design]",
+              "RelativeToolTip": "frmStok.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-16T00:16:55.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "frmUnit.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmUnit.vb",
+              "RelativeDocumentMoniker": "frmUnit.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmUnit.vb [Design]",
+              "RelativeToolTip": "frmUnit.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:20:05.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frmLupatPassword.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLupatPassword.Designer.vb",
+              "RelativeDocumentMoniker": "frmLupatPassword.Designer.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLupatPassword.Designer.vb",
+              "RelativeToolTip": "frmLupatPassword.Designer.vb",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAgwK0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:26:41.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "frmLupatPassword.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLupatPassword.vb",
+              "RelativeDocumentMoniker": "frmLupatPassword.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLupatPassword.vb [Design]",
+              "RelativeToolTip": "frmLupatPassword.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:26:04.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "frmLogin.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLogin.Designer.vb",
+              "RelativeDocumentMoniker": "frmLogin.Designer.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLogin.Designer.vb",
+              "RelativeToolTip": "frmLogin.Designer.vb",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAgwKMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:17:55.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frmLogin.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLogin.vb",
+              "RelativeDocumentMoniker": "frmLogin.vb",
+              "ToolTip": "C:\\Users\\zie\\source\\repos\\RentalPS\\frmLogin.vb [Design]",
+              "RelativeToolTip": "frmLogin.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T19:16:31.658Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
